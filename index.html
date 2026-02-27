@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Module Distribution Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- LOGIN VIEW -->
+    <div id="login-view">
+        <div class="header-section">
+            <div class="school-title">Mati National Comprehensive High School</div>
+            <div class="subtitle">Learning Module Distribution Tracker</div>
+        </div>
+
+        <div class="card">
+            <div class="tabs">
+                <button id="tab-login" class="tab-btn active" onclick="switchAuth('login')">Log in</button>
+                <button id="tab-sign" class="tab-btn" onclick="switchAuth('sign')">Sign up</button>
+            </div>
+
+            <h2 id="auth-title">Log in</h2>
+
+            <label>Username</label>
+            <input type="text" id="username">
+
+            <label>Password</label>
+            <input type="password" id="password">
+
+            <div id="confirm-pass-group" class="hidden">
+                <label>Confirm Password</label>
+                <input type="password" id="confirm-password">
+            </div>
+
+            <button class="main-btn" onclick="handleAuth()" id="auth-submit">Log in</button>
+        </div>
+    </div>
+
+    <!-- DASHBOARD VIEW -->
+    <div id="dashboard-view" class="hidden">
+        <div class="dashboard-header">
+            <div>
+                <h3>Module Distribution</h3>
+                <p id="user-display"></p>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+
+        <div class="card">
+            <h2>Record New Distribution</h2>
+            <form id="trackerForm">
+                <label>Student Name</label>
+                <input type="text" id="studentName" required>
+
+                <label>Module Title</label>
+                <input type="text" id="moduleTitle" required>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="parentAck">
+                    <label for="parentAck">Parent Acknowledged</label>
+                </div>
+
+                <button type="submit" class="main-btn">Save Record</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Distribution Report</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Module</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="reportTableBody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

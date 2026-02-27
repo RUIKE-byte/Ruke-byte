@@ -1,0 +1,165 @@
+:root {
+    --maroon: #7D1F35;
+    --cream: #FDF5E6;
+    --light-gray: #f4f4f4;
+    --success: #28a745;
+    --danger: #dc3545;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+    background-image: url('mnchs.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: overlay;
+}
+
+.container { 
+    width: 100%; 
+    max-width: 600px; 
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.header-section { 
+    text-align: center; 
+    margin-bottom: 20px; 
+}
+
+.school-title { 
+    color: var(--maroon); 
+    font-size: 22px; 
+    font-weight: bold; 
+    margin: 10px 0; 
+}
+
+/* Tabs */
+.tabs { 
+    display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+}
+
+.tab-btn { 
+    flex: 1; 
+    padding: 10px; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    font-weight: bold; 
+    background: #eee; 
+}
+
+.tab-btn.active { 
+    background: var(--maroon); 
+    color: white; 
+}
+
+/* Forms */
+label { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+    color: #555; 
+    font-size: 14px; 
+}
+
+input[type="text"], 
+input[type="password"] {
+    width: 100%; 
+    padding: 12px; 
+    margin-bottom: 15px;
+    border: 1px solid #ddd; 
+    border-radius: 8px; 
+    box-sizing: border-box;
+}
+
+.checkbox-group { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    margin-bottom: 15px; 
+}
+
+.main-btn {
+    width: 100%; 
+    padding: 12px; 
+    background: var(--maroon);
+    color: white; 
+    border: none; 
+    border-radius: 8px; 
+    font-size: 16px; 
+    font-weight: bold; 
+    cursor: pointer;
+}
+
+.main-btn:hover { 
+    opacity: 0.9; 
+}
+
+/* Table */
+table { 
+    width: 100%; 
+    border-collapse: collapse; 
+    margin-top: 10px; 
+    font-size: 14px; 
+}
+
+th { 
+    text-align: left; 
+    background: #f8f8f8; 
+    padding: 10px; 
+    border-bottom: 2px solid #ddd; 
+}
+
+td { 
+    padding: 10px; 
+    border-bottom: 1px solid #eee; 
+}
+
+.status-signed { 
+    color: var(--success); 
+    font-weight: bold; 
+}
+
+.status-pending { 
+    color: #888; 
+    font-style: italic; 
+}
+
+.delete-btn { 
+    background: var(--danger); 
+    color: white; 
+    border: none; 
+    padding: 5px 10px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    font-size: 12px;
+}
+
+.logout-btn { 
+    background: #555; 
+    color: white; 
+    padding: 8px 15px; 
+    border-radius: 5px; 
+    border: none; 
+    cursor: pointer; 
+}
+
+.hidden { 
+    display: none; 
+}
